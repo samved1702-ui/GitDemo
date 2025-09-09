@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Loan Department">
+  <test name="Regression folder">
+  <groups>
+  <run>
+  <include name="Smoke"/>
+  </run>
+  </groups>
+    <classes>
+    
+      <class name="Testngpackage.basicsoftestngday1"/>
+      <class name="Testngpackage.day2testng"/>
+      <class name="Testngpackage.day4"/>
+     <class name= "Testngpackage.day3"></class>
+     </classes>
+      
+   </test>
+ </suite> 
